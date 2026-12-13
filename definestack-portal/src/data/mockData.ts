@@ -64,6 +64,22 @@ export const productsData: Product[] = [
     status: 'Active',
     linkUrl: 'https://apps.microsoft.com/detail/9nzgmrpj9fj2?hl=en-US&gl=IN',
     msStoreProductId: '9nzgmrpj9fj2'
+  },
+  {
+    id: 'math-on',
+    title: 'Math-On',
+    description:
+      'Jungle tug-of-war math practice for kids — addition, subtraction, times & more.',
+    category: 'Mobile Game',
+    iconType: 'generic',
+    iconImage: '/math-on/app-icon.png',
+    features: [
+      'Jungle-themed tug-of-war math practice with four difficulty levels, from Sprout to Forest',
+      'Play solo against the computer or head-to-head with a friend via local device-to-device multiplayer',
+      'No ads, no accounts, and no personal data collected — built for kids'
+    ],
+    status: 'Coming Soon',
+    privacyPolicyUrl: '/apps/mathon/privacypolicy'
   }
 ]
 
